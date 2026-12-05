@@ -280,4 +280,8 @@ The project can be reproduced by running the notebook cells sequentially in Goog
 
 Supporting capabilities demonstrated in this repository: Python statistical computing, decision modeling, uncertainty propagation, and reproducible quantitative interpretation.
 
-Professional website: https://drimransarmad.com
+Professional website: [drimransarmad.com](https://drimransarmad.com)
+
+LinkedIn: [linkedin.com/in/dr-imran-sarmad](https://www.linkedin.com/in/dr-imran-sarmad/)
+
+Email: [imran@drimransarmad.com](mailto:imran@drimransarmad.com)
